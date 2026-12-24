@@ -1,0 +1,8 @@
+# -*- mode: snippet -*-
+# name: abbrev
+# key: abbrev
+# condition: (lean4-snippets-command-p)
+# expand-env: ((yas-indent-line nil))
+# --
+abbrev ${1:Name} : ${2:Type} :=
+  ${3:sorry}$0

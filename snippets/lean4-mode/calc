@@ -1,0 +1,9 @@
+# -*- mode: snippet -*-
+# name: calc
+# key: calc
+# condition: (lean4-snippets-step-p)
+# expand-env: ((yas-indent-line 'fixed) (indent-tabs-mode nil))
+# --
+calc
+  _ ${1:=} ${2:sorry} := by ${3:sorry}
+  _ ${4:=} _ := by ${5:sorry}$0

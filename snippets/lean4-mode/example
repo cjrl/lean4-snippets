@@ -1,0 +1,8 @@
+# -*- mode: snippet -*-
+# name: example
+# key: example
+# condition: (lean4-snippets-command-p)
+# expand-env: ((yas-indent-line nil))
+# --
+example : ${1:(sorry : Prop)} := by
+  ${2:sorry}$0

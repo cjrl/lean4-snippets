@@ -1,0 +1,2 @@
+abbrev Name : Type :=
+  sorry

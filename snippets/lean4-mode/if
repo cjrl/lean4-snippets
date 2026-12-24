@@ -1,0 +1,10 @@
+# -*- mode: snippet -*-
+# name: if
+# key: if
+# condition: (lean4-snippets-step-p)
+# expand-env: ((yas-indent-line 'fixed) (indent-tabs-mode nil))
+# --
+if ${1:h} : ${2:(sorry : Bool)} then
+  ${3:sorry}
+else
+  ${4:sorry}$0

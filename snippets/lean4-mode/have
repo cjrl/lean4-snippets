@@ -1,0 +1,8 @@
+# -*- mode: snippet -*-
+# name: have
+# key: have
+# condition: (lean4-snippets-step-p)
+# expand-env: ((yas-indent-line 'fixed) (indent-tabs-mode nil) (lean4-snippets--more (lean4-snippets-more-p)))
+# --
+have ${1:h} : ${2:(sorry : Prop)} := by
+  ${3:sorry}`(lean4-snippets-rest)`$0

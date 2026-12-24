@@ -1,0 +1,8 @@
+# -*- mode: snippet -*-
+# name: induction
+# key: induction
+# condition: (lean4-snippets-step-p)
+# expand-env: ((yas-indent-line 'fixed) (indent-tabs-mode nil))
+# --
+induction ${1:n} with
+| ${2:_} => ${3:sorry}$0

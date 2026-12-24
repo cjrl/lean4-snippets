@@ -1,0 +1,15 @@
+# -*- mode: snippet -*-
+# name: mutual
+# key: mutual
+# condition: (lean4-snippets-command-p)
+# expand-env: ((yas-indent-line nil))
+# --
+mutual
+
+def ${1:f} : ${2:sorry} :=
+  ${3:sorry}
+
+def ${4:g} : ${5:sorry} :=
+  ${6:sorry}
+
+end$0

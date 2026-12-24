@@ -1,0 +1,11 @@
+# -*- mode: snippet -*-
+# name: namespace
+# key: namespace
+# condition: (lean4-snippets-command-p)
+# expand-env: ((yas-indent-line nil))
+# --
+namespace ${1:Name}
+
+$0
+
+end $1

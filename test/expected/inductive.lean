@@ -1,0 +1,2 @@
+inductive Name where
+  | ctor

@@ -1,0 +1,9 @@
+# -*- mode: snippet -*-
+# name: constructor
+# key: constructor
+# condition: (lean4-snippets-step-p)
+# expand-env: ((yas-indent-line 'fixed) (indent-tabs-mode nil))
+# --
+constructor
+· ${1:sorry}
+· ${2:sorry}$0

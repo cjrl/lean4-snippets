@@ -1,0 +1,8 @@
+# -*- mode: snippet -*-
+# name: def
+# key: def
+# condition: (lean4-snippets-command-p)
+# expand-env: ((yas-indent-line nil))
+# --
+def ${1:name} : ${2:sorry} :=
+  ${3:sorry}$0

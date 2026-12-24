@@ -1,0 +1,8 @@
+# -*- mode: snippet -*-
+# name: instance
+# key: instance
+# condition: (lean4-snippets-command-p)
+# expand-env: ((yas-indent-line nil))
+# --
+instance : ${1:sorry} :=
+  ${2:sorry}$0

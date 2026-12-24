@@ -1,0 +1,7 @@
+# -*- mode: snippet -*-
+# name: fun
+# key: fun
+# condition: (lean4-snippets-step-p)
+# expand-env: ((yas-indent-line 'fixed) (indent-tabs-mode nil))
+# --
+fun ${1:x} => ${2:sorry}$0

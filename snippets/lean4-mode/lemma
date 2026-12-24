@@ -1,0 +1,8 @@
+# -*- mode: snippet -*-
+# name: lemma
+# key: lemma
+# condition: (lean4-snippets-command-p)
+# expand-env: ((yas-indent-line nil))
+# --
+lemma ${1:name} : ${2:(sorry : Prop)} := by
+  ${3:sorry}$0

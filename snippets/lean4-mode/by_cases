@@ -1,0 +1,8 @@
+# -*- mode: snippet -*-
+# name: by_cases
+# key: by_cases
+# condition: (lean4-snippets-step-p)
+# expand-env: ((yas-indent-line 'fixed) (indent-tabs-mode nil) (lean4-snippets--more (lean4-snippets-more-p)))
+# --
+by_cases ${1:h} : ${2:(sorry : Prop)}
+· ${3:sorry}`(lean4-snippets-rest "\n· sorry")`$0

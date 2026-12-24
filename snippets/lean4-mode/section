@@ -1,0 +1,11 @@
+# -*- mode: snippet -*-
+# name: section
+# key: section
+# condition: (lean4-snippets-command-p)
+# expand-env: ((yas-indent-line nil))
+# --
+section ${1:Name}
+
+$0
+
+end $1

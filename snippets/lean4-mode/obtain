@@ -1,0 +1,8 @@
+# -*- mode: snippet -*-
+# name: obtain
+# key: obtain
+# condition: (lean4-snippets-step-p)
+# expand-env: ((yas-indent-line 'fixed) (indent-tabs-mode nil) (lean4-snippets--more (lean4-snippets-more-p)))
+# --
+obtain ⟨${1:x, hx}⟩ : ${2:∃ x : Nat, sorry} := by
+  ${3:sorry}`(lean4-snippets-rest)`$0

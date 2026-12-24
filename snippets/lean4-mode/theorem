@@ -1,0 +1,8 @@
+# -*- mode: snippet -*-
+# name: theorem
+# key: theorem
+# condition: (lean4-snippets-command-p)
+# expand-env: ((yas-indent-line nil))
+# --
+theorem ${1:name} : ${2:(sorry : Prop)} := by
+  ${3:sorry}$0
